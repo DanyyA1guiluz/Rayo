@@ -1,0 +1,11 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:Rayo.Views"
+        x:Class="Rayo.MainWindow"
+        Title="RAYO"
+        Width="400" Height="700"
+        WindowStartupLocation="CenterScreen">
+
+  <views:MainView />
+
+</Window>
